@@ -146,23 +146,29 @@
       scroll-margin:100px;
     }
 
-    #nocturne-input-status {
-      position:fixed;
-      bottom:16px;
-      left:16px;
-      z-index:999999;
-      padding:9px 13px;
-      border:1px solid rgba(94,234,212,.35);
-      border-radius:8px;
-      background:rgba(10,10,20,.90);
-      color:#5eead4;
-      font:11px monospace;
-      letter-spacing:1px;
-      pointer-events:none;
-      backdrop-filter:blur(12px);
-      transition:opacity .3s ease;
-    }
 
+#nocturne-input-status {
+  position: fixed;
+  top: 50%;
+  left: 20px;
+  bottom: auto;
+  transform: translateY(-50%);
+  z-index: 999999;
+
+  padding: 9px 13px;
+  border: 1px solid rgba(94,234,212,.35);
+  border-radius: 8px;
+
+  background: rgba(10,10,20,.90);
+  color: #5eead4;
+
+  font: 11px monospace;
+  letter-spacing: 1px;
+
+  pointer-events: none;
+  backdrop-filter: blur(12px);
+  transition: opacity .3s ease;
+}
     @keyframes deityBreathe {
       0%,100% {
         opacity:.55;

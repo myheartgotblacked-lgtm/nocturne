@@ -3185,6 +3185,85 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
  render();
 })();
 </script>
+
+<!-- NOCTURNE NAVIGATION FIX v2 -->
+<style>
+  header { position: sticky; top: 0; z-index: 1200; }
+  .nav-directory { position: relative; z-index: 1201; }
+  .nav-directory-panel { z-index: 1202; pointer-events: auto; }
+  .nav-directory-panel a { display: block; position: relative; z-index: 1; cursor: pointer; }
+  main section[id] { scroll-margin-top: 105px; }
+</style>
+<script>
+(() => {
+  "use strict";
+
+  function closeDirectory(link) {
+    const details = link.closest(".nav-directory");
+    if (details) details.open = false;
+    const mobileNav = document.getElementById("navLinks");
+    if (mobileNav) mobileNav.classList.remove("open");
+  }
+
+  // Capture the click before other page scripts can interfere with it.
+  document.addEventListener("click", (event) => {
+    const link = event.target.closest("a[href^='#']");
+    if (!link) return;
+
+    const rawHash = link.getAttribute("href");
+    if (!rawHash || rawHash === "#") return;
+
+    let id;
+    try { id = decodeURIComponent(rawHash.slice(1)); }
+    catch (_) { id = rawHash.slice(1); }
+
+    const target = document.getElementById(id);
+    if (!target) return;
+
+    event.preventDefault();
+    event.stopPropagation();
+    closeDirectory(link);
+
+    // Let the menu close first, then move to the real section.
+    requestAnimationFrame(() => {
+      target.scrollIntoView({
+        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+        block: "start"
+      });
+      if (history.replaceState) history.replaceState(null, "", "#" + encodeURIComponent(id));
+      document.querySelectorAll(".nav-directory-panel a").forEach(item => {
+        item.classList.toggle("active", item.getAttribute("href") === "#" + id);
+      });
+    });
+  }, true);
+
+  // Keep the dropdown links highlighted for the section currently in view.
+  const sections = document.querySelectorAll("main section[id]");
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        document.querySelectorAll(".nav-directory-panel a").forEach(link => {
+          link.classList.toggle("active", link.getAttribute("href") === "#" + entry.target.id);
+        });
+      });
+    }, { rootMargin: "-25% 0px -65% 0px" });
+    sections.forEach(section => observer.observe(section));
+  }
+
+  // Support direct links such as site.html#archive.
+  window.addEventListener("load", () => {
+    if (!location.hash) return;
+    let id;
+    try { id = decodeURIComponent(location.hash.slice(1)); }
+    catch (_) { id = location.hash.slice(1); }
+    const target = document.getElementById(id);
+    if (target) setTimeout(() => target.scrollIntoView({ behavior: "auto", block: "start" }), 100);
+  });
+})();
+</script>
+<!-- /NOCTURNE NAVIGATION FIX -->
+
 </body>
 </html>
 
