@@ -36,3 +36,13 @@ NOCTURNE با الهام از تاریکی شب، معماری صنعتی، جه
 *The night is not the end. It is where everything begins.*
 
 **EST. 2026 — A WORLD BEYOND THE ORDINARY**
+
+
+## Christmas Red Edition 3.0
+
+- Updated the interface to a deep-black and neon-red visual theme.
+- Refined responsive layouts for desktop, laptop, tablet, and mobile screens.
+- Added a lightweight visual polish layer while preserving existing page modules and interactions.
+- Updated the Deity Core accent palette; keyboard and gamepad navigation remain supported.
+- Retained the Christmas countdown, snowfall, tree, greeting card, and local music player.
+- Keep `index.html`, `deity.js`, and `music.mp3` in the same project directory (or preserve the existing script paths).

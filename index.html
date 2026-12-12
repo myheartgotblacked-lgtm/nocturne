@@ -5,8 +5,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#090914">
-<meta name="description" content="NOCTURNE 2.4 — Christmas / Deity Core">
-<title>NOCTURNE 2.4 — Christmas / Deity Core</title>
+<meta name="description" content="NOCTURNE 3.0 — Christmas Red Edition">
+<title>NOCTURNE 3.0 — Christmas Red Edition</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1776,6 +1776,9 @@ main{transition:opacity 1.15s ease,transform 1.35s cubic-bezier(.2,.75,.2,1),fil
 .site-circuit{position:fixed;inset:0;z-index:3;pointer-events:none;opacity:.1;mix-blend-mode:screen}.site-circuit path{fill:none;stroke:#9eabd3;stroke-width:.7;stroke-dasharray:2 12;animation:wire-flow 28s linear infinite}.site-circuit circle{fill:#9fe8dc}
 @media(max-width:700px){.quantum-section{min-height:auto;padding:55px 0}.quantum-stage{height:360px}.quantum-core{transform:scale(.78)}.quantum-readout{font-size:8px;padding:8px}.quantum-readout.qr1{left:1%;top:8%}.quantum-readout.qr2{right:1%;top:12%}.quantum-readout.qr3{left:1%;bottom:5%}.quantum-readout.qr4{right:1%;bottom:5%}.guardian-roster{grid-template-columns:1fr}.guardian-card{min-height:125px}.guardian-art{width:72px;height:96px}}
 </style>
+
+
+
 </head>
 
 <body>
@@ -2094,7 +2097,7 @@ const clock=new THREE.Clock();function animate(){requestAnimationFrame(animate);
       <a class="primary-btn" href="#discover">شروع کاوش <span aria-hidden="true">↙</span></a>
       <a class="secondary-btn" href="#dashboard">داشبورد</a>
     </div>
-    <div class="hero-meta"><span class="hero-live-dot" aria-hidden="true"></span><span>هسته‌ی NOCTURNE فعال است</span><span class="hero-meta-code">DEITY CORE · 2.4</span></div>
+    <div class="hero-meta"><span class="hero-live-dot" aria-hidden="true"></span><span>هسته‌ی NOCTURNE فعال است</span><span class="hero-meta-code">DEITY CORE · 3.0</span></div>
   </div>
   <div class="hero-visual" aria-label="هسته‌ی کیهانی NOCTURNE" role="img">
     <span class="hero-orbit-label top" aria-hidden="true">AETHER / 01</span>
@@ -2278,8 +2281,8 @@ const clock=new THREE.Clock();function animate(){requestAnimationFrame(animate);
   <div class="card reveal">
 
     <div class="archive-item">
-      <span>NOCTURNE 2.4 — Christmas / Deity Core</span>
-      <span>نسخه 2.4</span>
+      <span>NOCTURNE 3.0 — Christmas Red Edition</span>
+      <span>نسخه 3.0</span>
     </div>
 
     <div class="archive-item">
@@ -2343,7 +2346,7 @@ const clock=new THREE.Clock();function animate(){requestAnimationFrame(animate);
 
 <script>
 // =====================================
-// NOCTURNE 2.3 CHRISTMAS CORE
+// NOCTURNE 3.0 CHRISTMAS RED CORE
 // =====================================
 
 const $ = id => document.getElementById(id);
@@ -3293,6 +3296,190 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 </script>
 <!-- /NOCTURNE NAVIGATION FIX -->
 
+
+<style id="nocturne-christmas-red-v3">
+:root {
+  color-scheme: dark;
+  --bg:#070708;
+  --panel:rgba(20,12,14,.88);
+  --panel2:rgba(29,15,18,.84);
+  --border:rgba(255,65,83,.22);
+  --purple:#ff334f;
+  --cyan:#ff6677;
+  --pink:#ff9aa5;
+  --text:#f7f1f2;
+  --muted:#b7a4a8;
+  --radius:20px;
+  --glow:0 0 34px rgba(255,35,60,.13);
+  --red:#ff334f;
+  --green:#42d99a;
+  --accent:#ff334f;
+  --accent-soft:rgba(255,51,79,.14);
+}
+html { scroll-behavior:smooth; scroll-padding-top:92px; }
+body {
+  background:
+    radial-gradient(ellipse at 82% 0%,rgba(110,8,22,.17),transparent 38%),
+    radial-gradient(ellipse at 4% 72%,rgba(75,7,17,.13),transparent 34%),
+    var(--bg);
+  text-rendering:optimizeLegibility;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+::selection { background:rgba(255,51,79,.34); color:#fff; }
+.ambient.one { background:#ff173d; opacity:.12; }
+.ambient.two { background:#8d1027; opacity:.10; }
+header {
+  background:rgba(7,7,8,.88);
+  border-bottom-color:rgba(255,51,79,.2);
+  -webkit-backdrop-filter:blur(16px);
+  backdrop-filter:blur(16px);
+}
+.logo,.footer-logo {
+  background:linear-gradient(100deg,#fff1f3 0%,#ff6478 42%,#c30d2d 100%);
+  color:transparent;
+  -webkit-background-clip:text;
+  background-clip:text;
+}
+.nav-links a:hover,.nav-links a.active,
+.nav-directory-panel a.active,.nav-directory-panel a:hover { color:#ff7182; }
+.icon-btn:hover,.discord-action:hover { border-color:#ff536b; color:#ff8290; }
+.card,.discord-main,.discord-banner,.christmas-card,
+.settings-panel,.nav-links,.toast {
+  border-color:rgba(255,65,83,.2);
+}
+.card {
+  background:linear-gradient(145deg,rgba(31,15,19,.91),rgba(12,10,12,.94));
+  box-shadow:0 12px 38px rgba(0,0,0,.2),0 0 26px rgba(160,12,35,.055);
+}
+.card:hover {
+  border-color:rgba(255,76,96,.48);
+  box-shadow:0 18px 44px rgba(0,0,0,.28),0 0 30px rgba(255,35,60,.10);
+  transform:translateY(-4px);
+}
+.primary-btn {
+  color:#fff;
+  background:linear-gradient(105deg,#ff5269,#c90d32 62%,#8f0925);
+  box-shadow:0 8px 24px rgba(205,13,50,.18);
+}
+.primary-btn:hover { box-shadow:0 12px 32px rgba(255,45,75,.28); }
+.secondary-btn { border-color:rgba(255,86,105,.32); }
+.eyebrow,.hero-overline,.activity-label,.christmas-wish-title { color:#ff7182; }
+.eyebrow::before,.hero-overline::before { background:#ff536b; box-shadow:0 0 10px #ff536b; }
+.hero h1 span,.clock {
+  background:linear-gradient(100deg,#fff1f3,#ff657b 48%,#bd0b31);
+  color:transparent;
+  -webkit-background-clip:text;
+  background-clip:text;
+}
+.hero-live-dot { background:#ff5269; box-shadow:0 0 12px #ff5269; }
+.hero-visual::before {
+  background:radial-gradient(circle,rgba(255,45,70,.16),rgba(160,8,34,.055) 48%,transparent 72%);
+}
+.orbit { border-color:rgba(255,75,95,.32); box-shadow:0 0 80px rgba(255,45,70,.10); }
+.orbit::before,.orbit::after { border-color:rgba(255,90,110,.24); }
+.core {
+  background:radial-gradient(circle at 35% 30%,#ffd1d7,#ff405e 40%,#300711 78%);
+  box-shadow:0 0 45px rgba(255,55,80,.65),0 0 100px rgba(190,12,45,.22);
+}
+.orbit-dot { background:#ff6579; box-shadow:0 0 18px #ff6579; }
+.discord-main {
+  background:linear-gradient(145deg,rgba(35,15,20,.97),rgba(10,9,11,.97));
+  box-shadow:0 15px 65px rgba(120,5,28,.15);
+}
+.discord-banner {
+  background:radial-gradient(circle at 20% 50%,rgba(255,55,80,.25),transparent 35%),
+    radial-gradient(circle at 75% 20%,rgba(170,10,40,.35),transparent 40%),
+    linear-gradient(120deg,#1b090e,#32101a,#10090d);
+}
+.discord-avatar { border-color:#1b0c11; }
+.discord-avatar-status { border-color:#1b0c11; }
+.discord-action { background:rgba(255,60,82,.08); }
+.discord-action:hover { color:#ff8290; }
+.christmas-card {
+  background:radial-gradient(circle at 15% 50%,rgba(255,45,70,.16),transparent 40%),
+    radial-gradient(circle at 85% 20%,rgba(40,130,86,.10),transparent 40%),
+    linear-gradient(135deg,#1d0b11,#100b0e,#1b0c12);
+  box-shadow:0 15px 65px rgba(150,10,35,.14);
+}
+.christmas-title { background:linear-gradient(100deg,#fff0f2,#ff6d82,#d5163d); color:transparent; -webkit-background-clip:text; background-clip:text; }
+.countdown-unit { border-color:rgba(255,255,255,.13); background:rgba(20,5,10,.34); }
+.countdown-number { text-shadow:0 0 18px rgba(255,55,80,.25); }
+.christmas-wish { border-color:rgba(255,90,110,.24); background:rgba(8,5,7,.42); }
+.christmas-wish-title { color:#ff8290; }
+.christmas-date { color:#ff9aa5; }
+.tree-light:nth-child(1),.tree-light:nth-child(5) { color:#ff5269; }
+.gift { background:#b51235; }
+footer { border-top-color:rgba(255,65,83,.2); }
+.toast { background:#210b12; }
+.settings-panel { background:#15090e; }
+.nav-links { background:#10090d; }
+#nocturne-input-status { border-color:rgba(255,80,100,.42); color:#ff8190; }
+.nocturne-focused { outline-color:#ff536b !important; box-shadow:0 0 16px rgba(255,65,85,.28); }
+/* Smooth, restrained motion: avoid expensive whole-page effects. */
+.card,.primary-btn,.secondary-btn,.icon-btn,.discord-action,
+.nav-links a,.settings-panel,.toast,.reveal { transition-duration:.22s; }
+.card,.discord-main,.christmas-card { transform:translateZ(0); }
+img { max-width:100%; }
+button,a,input,select,textarea { -webkit-tap-highlight-color:transparent; }
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible {
+  outline:2px solid #ff6478; outline-offset:3px;
+}
+/* Tablet and phone layout refinements */
+@media (max-width:900px) {
+  .container { width:min(92%,1180px); }
+  .dashboard { grid-template-columns:1fr 1fr; }
+  .hero { grid-template-columns:1fr; gap:10px; }
+  .hero-copy { text-align:center; }
+  .hero p { margin-right:auto; margin-left:auto; }
+  .hero-actions,.hero-meta { justify-content:center; }
+  .hero-visual { min-height:330px; }
+}
+@media (max-width:700px) {
+  html { scroll-padding-top:76px; }
+  header { padding:10px 4%; }
+  .nav { gap:10px; }
+  .logo { font-size:19px; }
+  .nav-links { top:64px; max-height:calc(100dvh - 82px); overflow:auto; }
+  .container { width:92%; }
+  .hero { padding:34px 0 24px; min-height:0; }
+  .hero h1 { font-size:clamp(36px,10vw,54px); }
+  .hero p { font-size:13px; line-height:2; }
+  .hero-visual { min-height:285px; }
+  .orbit { width:min(66vw,245px); height:min(66vw,245px); }
+  .core { width:88px; height:88px; }
+  .section { padding:34px 0; }
+  .section-head { align-items:flex-start; flex-direction:column; }
+  .grid,.dashboard { grid-template-columns:1fr; }
+  .christmas-card { grid-template-columns:1fr; padding:22px 13px; }
+  .tree-area { min-height:260px; grid-row:1; overflow:hidden; }
+  .christmas-info { grid-row:2; }
+  .christmas-tree { transform:scale(.84); }
+  .countdown { gap:6px; }
+  .countdown-unit { padding:10px 3px; }
+  .countdown-number { font-size:clamp(19px,6vw,27px); }
+  .player { grid-template-columns:auto minmax(0,1fr); gap:12px; }
+  .player-controls { grid-column:1 / -1; justify-content:center; }
+  .discord-profile-content { padding-inline:14px; }
+  .discord-profile-row { gap:10px; }
+  .discord-actions { flex-wrap:wrap; }
+  .settings-panel { top:70px; left:4%; width:92%; }
+  .christmas-wish-actions button { flex:1 1 auto; }
+}
+@media (max-width:380px) {
+  .nav-actions { gap:6px; }
+  .icon-btn { width:35px; height:35px; }
+  .logo { font-size:17px; letter-spacing:2px; }
+  .hero h1 { font-size:35px; }
+  .countdown-label { font-size:8px; }
+  .discord-extra { grid-template-columns:1fr; }
+}
+@media (prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto; }
+  *,*::before,*::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
+  .reveal { opacity:1 !important; transform:none !important; }
+}
+</style>
 </body>
 </html>
 
