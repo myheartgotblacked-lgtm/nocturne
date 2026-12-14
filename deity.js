@@ -64,23 +64,23 @@
       z-index:-1;
       border-radius:50%;
       pointer-events:none;
-      border:1px solid rgba(255,75,95,.38);
+      border:1px solid rgba(255,51,85,.38);
       background:
         radial-gradient(
           circle at var(--deity-x,50%) var(--deity-y,50%),
-          rgba(255,65,85,.15),
+          rgba(255,51,85,.15),
           transparent 48%
         );
       box-shadow:
-        0 0 34px rgba(255,45,70,.15),
-        inset 0 0 40px rgba(180,10,40,.10);
+        0 0 34px rgba(255,45,80,.15),
+        inset 0 0 40px rgba(180,10,38,.10);
       animation:deityBreathe 6s ease-in-out infinite;
     }
 
     .deity-ring {
       position:absolute;
       inset:-20px;
-      border:1px solid rgba(255,75,95,.25);
+      border:1px solid rgba(255,51,85,.25);
       border-radius:50%;
       pointer-events:none;
       transform:rotateX(65deg) rotateZ(var(--ring-angle));
@@ -88,14 +88,14 @@
 
     .deity-ring.ring-two {
       inset:-6px;
-      border-color:rgba(255,95,110,.22);
+      border-color:rgba(255,51,85,.22);
       transform:rotateY(65deg) rotateZ(-24deg);
     }
 
     .deity-ring.ring-three {
       inset:18px;
       border-style:dashed;
-      border-color:rgba(255,80,100,.18);
+      border-color:rgba(255,51,85,.18);
       transform:rotateX(72deg) rotateZ(20deg);
     }
 
@@ -105,12 +105,12 @@
       top:50%;
       z-index:2;
       transform:translate(-50%,-50%);
-      color:#fff0f2;
+      color:#fcf3f4;
       font-size:27px;
       line-height:1;
       text-shadow:
-        0 0 12px #ff6478,
-        0 0 30px rgba(255,80,100,.78);
+        0 0 12px #ff3355,
+        0 0 30px rgba(255,51,85,.78);
       pointer-events:none;
       animation:deitySigil 4s ease-in-out infinite;
     }
@@ -121,7 +121,7 @@
       height:4px;
       border-radius:50%;
       pointer-events:none;
-      background:var(--particle-color,#ff6478);
+      background:var(--particle-color,#ff3355);
       box-shadow:0 0 9px currentColor;
       animation:
         deityDrift
@@ -143,9 +143,9 @@
     }
 
     .nocturne-focused {
-      outline:2px solid #ff6478 !important;
+      outline:2px solid #ff3355 !important;
       outline-offset:5px !important;
-      box-shadow:0 0 16px rgba(255,65,85,.28);
+      box-shadow:0 0 16px rgba(255,51,85,.28);
       scroll-margin:100px;
     }
 
@@ -157,10 +157,10 @@
       transform:translateY(-50%);
       z-index:999999;
       padding:9px 13px;
-      border:1px solid rgba(255,100,120,.35);
+      border:1px solid rgba(255,51,85,.35);
       border-radius:8px;
-      background:rgba(10,5,8,.90);
-      color:#ff6478;
+      background:rgba(6,3,4,.90);
+      color:#ff3355;
       font:11px monospace;
       letter-spacing:1px;
       pointer-events:none;
@@ -285,7 +285,7 @@
 
       particle.style.setProperty(
         "--particle-color",
-        i % 2 ? "#ff334f" : "#ff6478"
+        i % 2 ? "#ff3355" : "#ff3355"
       );
 
       particle.style.setProperty(
@@ -807,7 +807,7 @@
 
   console.log(
     "%c NOCTURNE DEITY CORE 3.1 RED ONLINE ",
-    "background:#12070b;color:#ff6478;padding:8px;font-weight:bold;"
+    "background:#0b0606;color:#ff3355;padding:8px;font-weight:bold;"
   );
 
 })();

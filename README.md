@@ -46,3 +46,13 @@ NOCTURNE با الهام از تاریکی شب، معماری صنعتی، جه
 - Updated the Deity Core accent palette; keyboard and gamepad navigation remain supported.
 - Retained the Christmas countdown, snowfall, tree, greeting card, and local music player.
 - Keep `index.html`, `deity.js`, and `music.mp3` in the same project directory (or preserve the existing script paths).
+
+
+## Red & Black Theme 3.1
+
+- Unified the theme colors in `index.html` and `deity.js` around black and red.
+- Replaced the purple, cyan, lime, and other accent colors with shades of red; main text stays light.
+- Kept the original online-status indicator colors so each status remains distinguishable.
+- Images and emojis keep their original colors.
+- Layout and features were not changed.
+- Replace both `index.html` and `deity.js`, and keep `music.mp3` in the same directory.
